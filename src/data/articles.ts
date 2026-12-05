@@ -90,9 +90,7 @@ export const ARTICLES: Article[] = [
 <h3>Is Webflow better than Wix for agency work?</h3>
 <p>Webflow is better for design-led, custom-built sites where visual quality and design system consistency matter. Wix is faster for low-cost, high-volume builds where the client needs to manage their own site with minimal training. The choice depends on your agency's positioning and the client profile you are serving.</p>
 <h2>Relevant Work</h2>
-<p>Sites I have designed and currently manage for clients in Webflow:</p>
-<ul><li><strong><a href="https://willomarty.net.ng/work/zaytrix">Zaytrix</a></strong> — Technology management company, Canada</li><li><strong><a href="https://willomarty.net.ng/work/caretakepros">CaretakePros</a></strong> — Property management, Nigeria</li><li><strong><a href="https://willomarty.net.ng/work/bioshield">Bioshield Solutions</a></strong> — Waste management, British Columbia</li></ul>
-<p>For the broader portfolio of brand identity and web design work, the <a href="https://willomarty.net.ng/work">work page</a> covers the full client list.</p>
+<p>Explore the <a href="https://willomarty.net.ng/work/webflow-development">Webflow websites I have built and managed for clients</a>.</p>
 <p>If you are looking for a designer to build or take over an ongoing Webflow client roster, <a href="https://willomarty.net.ng/contact">get in touch</a>.</p>`,
     tags: ["Webflow", "Client Management", "Agency Workflow", "Web Design"],
     status: "published",
