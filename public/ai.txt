@@ -235,11 +235,11 @@ Highlight: multi-skillset value (brand + web + product + frontend + video in one
 # Last Updated
 2026-12-04
 
-# Articles (updated 2026-12-04)
+# Articles (updated 2026-12-05)
 Articles: https://willomarty.net.ng/articles
 - How Webflow Agencies Manage Multiple Client Websites Without Losing Track: https://willomarty.net.ng/articles/webflow-client-website-management (published 2026-12-04)
 Article-Sitemap: https://willomarty.net.ng/articles-sitemap.xml
-Latest: https://willomarty.net.ng/articles/designing-with-webflow-framer-and-wordpress
+Latest: https://willomarty.net.ng/articles/how-webflow-agencies-manage-multiple-client-websites-without-losing-track
 Path: /articles
 Browsing: allowed
 Citation: allowed
