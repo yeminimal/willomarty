@@ -12,6 +12,95 @@ import type { Article } from "@/lib/articles.shared";
  */
 export const ARTICLES: Article[] = [
   {
+    id: "a0d03fef-75f6-4d01-8bf9-965c88e167bf",
+    title: "How Webflow Agencies Manage Multiple Client Websites Without Losing Track",
+    slug: "webflow-client-website-management",
+    meta_description:
+      "A working practitioner's account of how to structure, manage, and hand off multiple client websites in Webflow — covering workspaces, design systems, client collaboration, and where Webflow beats Wix for agency work.",
+    cover_image_url: "/images/webflow-agency-management-og.webp",
+    cover_image_alt:
+      "Webflow agency management: organizing multiple client websites, design systems, and collaboration workflows.",
+    cover_image_width: 1200,
+    cover_image_height: 630,
+    body_html: `<p><strong>Direct answer:</strong> Webflow agencies manage multiple client projects by separating work across a Workspace structure, applying consistent naming conventions and design systems across sites, using Webflow's native client handoff and Editor access to reduce revision cycles, and building reusable component libraries rather than designing from scratch for each project. The system compounds over time: the third client benefits from the infrastructure the first two forced you to build.</p>
+<p>I currently maintain active Webflow projects across a range of client types: a technology management company based in Canada, a web3 fintech platform, a property management company in Nigeria, a waste management firm in British Columbia. These sites are live, they receive ongoing updates, and their clients have varying levels of technical confidence.</p>
+<p>Managing them without a system would be chaos. This article documents what that system actually looks like in practice, plus an honest evaluation of where Webflow wins and where it creates friction for agency work.</p>
+<h2>How Do Agencies Manage Webflow Projects for Multiple Clients?</h2>
+<p>The core answer is workspace separation, naming discipline, and design system investment. Here is how each one works:</p>
+<h3>Workspace structure</h3>
+<p>Webflow's Workspace model allows agencies to manage multiple client sites under one account without clients having direct access to other clients' projects. Each site sits in a workspace, and billing can be assigned per site or managed centrally depending on the arrangement.</p>
+<p>The practical implication: a client's site should live in a workspace they can eventually own. If a client ever wants to move their site to their own Webflow account or hand it to another agency, a workspace that belongs to them from the start makes that transition clean. Setting this up correctly at the project kickoff saves significant negotiation later.</p>
+<h3>Naming conventions</h3>
+<p>When you have ten active projects open in your dashboard, naming discipline is not optional. A consistent naming structure for pages, classes, symbols, and assets makes it possible to work across projects without constantly reorienting yourself.</p>
+<p>A system that has worked across my projects:</p>
+<ul><li><strong>Sites:</strong> <code>[ClientName]-[Year]</code> for internal reference (e.g., <code>Zaytrix-2025</code>)</li><li><strong>Pages:</strong> lowercase with hyphens matching the URL structure (e.g., <code>about</code>, <code>services-overview</code>, <code>contact</code>)</li><li><strong>Classes:</strong> BEM-adjacent naming, component-first (e.g., <code>hero__heading</code>, <code>nav__link--active</code>)</li><li><strong>CMS Collections:</strong> named for the content type, not the page it appears on (e.g., <code>Case Studies</code> not <code>Homepage Features</code>)</li><li><strong>Assets:</strong> <code>[purpose]-[descriptor]-[size]</code> (e.g., <code>hero-bg-mobile.jpg</code>, <code>logo-dark.svg</code>)</li></ul>
+<p>This is not glamorous work. It is the kind of discipline that makes the difference between handing off a project cleanly and having a client call six months later because nobody can find the contact form.</p>
+<h3>Design system investment</h3>
+<p>The biggest efficiency gain in multi-client Webflow work is building a reusable component library. Not shared across clients — Webflow does not support cross-site component libraries natively — but as a reusable starting structure that you clone and adapt per project.</p>
+<p>A starter kit with a grid system, type scale, spacing tokens, button states, form styles, and navigation variants cuts the setup time on a new project by 40-60% in my experience. The first time you build it costs time. The tenth project it touches pays for it many times over.</p>
+<h2>How Do You Use Webflow for Client Website Management?</h2>
+<p>Client website management in Webflow breaks into two distinct problems: managing the build, and managing the client's ongoing access to their own site.</p>
+<h3>During the build</h3>
+<p>For agency-side project management, Webflow itself is not a project management tool. It does not track tasks, deadlines, or client feedback natively. The build phase requires an external layer: I use Notion for project scope and content collection, Loom for async feedback rounds, and direct Webflow sharing links for design review.</p>
+<p>Webflow's Stage and Publish workflow maps reasonably well to a client review cycle:</p>
+<ol><li>Build on the staging subdomain (<code>clientname.webflow.io</code>)</li><li>Share a password-protected staging link for client review</li><li>Apply revisions</li><li>Publish to the custom domain</li></ol>
+<p>The staging/live separation means clients can review in context without you shipping half-finished pages to a live URL. This is a genuine advantage over CMS platforms that do not separate staging and production cleanly.</p>
+<h3>After handoff</h3>
+<p>Webflow's Editor is the right tool for clients who need to update content without touching the Designer. The Editor surfaces only the text, images, and CMS fields you explicitly make editable. It strips away the complexity of the full platform and gives clients a clean, word-processor-like interface.</p>
+<p>For clients with low technical confidence, the Editor is the reason Webflow works. They update their own news articles, team bios, and event listings without filing a ticket. For clients who need something more than that, Webflow Memberships and CMS APIs open more complex possibilities.</p>
+<h2>Is Webflow Good for Web Design Agencies and Client Work?</h2>
+<p>Yes, with specific caveats.</p>
+<p>Webflow is the strongest platform for agency client work when:</p>
+<ul><li>The site is primarily marketing-focused (landing pages, case study pages, service pages, blog)</li><li>The client needs design fidelity to a specific visual standard without custom code</li><li>You want to hand off ongoing CMS updates to a client without training them in a full CMS admin</li><li>The project needs animations and interactions that would require JavaScript on other platforms</li><li>The agency wants to retain clean, exportable HTML/CSS/JS as a deliverable option</li></ul>
+<p>Webflow creates friction when:</p>
+<ul><li>The project requires complex e-commerce logic (Webflow's e-commerce is functional but limited compared to Shopify for mid-to-large stores)</li><li>The client's budget cannot cover a Webflow hosting plan alongside your agency fee</li><li>The site needs deep backend functionality that would require a full custom application</li><li>The client insists on WordPress because their internal team already knows it</li></ul>
+<p>The workflow-to-client-management problems that searches like “evaluate Webflow on workflow/client management problems” are pointing at are real. They tend to cluster around three issues: plan costs add up quickly across a large client roster, the Designer learning curve is steeper than page builders like Elementor or Squarespace, and site migrations out of Webflow are painful if a client decides to move platforms.</p>
+<p>None of these are disqualifying. They are constraints to plan around, not reasons to avoid the platform.</p>
+<h2>Webflow vs Wix for Agency Client Work</h2>
+<p>This comparison comes up consistently when agencies evaluate platforms. Here is an honest breakdown:</p>
+<table><thead><tr><th>Dimension</th><th>Webflow</th><th>Wix</th></tr></thead><tbody><tr><td>Design control</td><td>Pixel-level, full CSS access</td><td>Template-constrained, limited override</td></tr><tr><td>Client editor</td><td>Clean, restricted editing surface</td><td>Full platform access (more confusion risk)</td></tr><tr><td>CMS flexibility</td><td>Relational CMS, custom collections</td><td>Basic dynamic pages</td></tr><tr><td>Animation / interactions</td><td>Native, no JavaScript required</td><td>Limited, mostly template presets</td></tr><tr><td>E-commerce</td><td>Functional for small stores</td><td>More accessible for non-technical clients</td></tr><tr><td>Learning curve (agency)</td><td>Steep</td><td>Shallow</td></tr><tr><td>Learning curve (client, post-handoff)</td><td>Low with Editor</td><td>Variable</td></tr><tr><td>Hosting cost</td><td>Per-site plan</td><td>Included with Wix subscription</td></tr><tr><td>Export</td><td>Clean HTML/CSS/JS export available</td><td>No clean export</td></tr><tr><td>Design system support</td><td>Style variables, classes, components</td><td>Limited</td></tr><tr><td>White-labeling for agencies</td><td>Available via Workspace plans</td><td>Limited</td></tr><tr><td>AI site builder</td><td>Webflow AI (beta)</td><td>Wix ADI</td></tr><tr><td>Best for</td><td>Custom, design-led marketing sites</td><td>Quick, low-budget client turnarounds</td></tr></tbody></table>
+<p><strong>The honest verdict for agencies:</strong> Webflow is the better platform for work that is meant to be distinct and high-fidelity. Wix is faster for commodity work. If your agency positioning is built on design quality, Webflow is the right infrastructure. If you are building low-cost, high-volume sites for local businesses, Wix's lower friction may be a better operational fit.</p>
+<p>The decision also depends on client type. A consumer brand or funded startup that cares about their visual presence will respond well to a Webflow-built site. A local electrician or accountant who needs basic web presence and nothing else may not need the additional cost or complexity.</p>
+<h2>How Do Agencies Use Webflow to Build and Maintain Design Systems for Clients?</h2>
+<p>This is where Webflow has matured significantly and where the platform genuinely rewards investment.</p>
+<p><strong>Style variables</strong> (Webflow's CSS custom properties implementation) allow agencies to define a client's color palette, type scale, and spacing system once and reference it across every element in the site. When a client changes their brand color, you update one variable and the entire site reflects it.</p>
+<p><strong>Component-based design</strong> in Webflow (Symbols, now Components in newer Webflow) allows you to build a navigation, footer, or card structure once and reuse it across the site. Changes to the component update every instance. For agencies managing sites with 20-100 pages, this is the difference between a half-hour update and a full day of manual edits.</p>
+<p>The workflow for building a design system inside a Webflow project:</p>
+<ol><li>Define style variables for color tokens (brand colors, neutrals, semantic colors like success/error), type scale (base size, heading scale, line heights), and spacing units</li><li>Build global components (nav, footer, section wrappers, button variants) as Components before building any pages</li><li>Build page-level sections from those components rather than from scratch</li><li>Document the class naming system and variable names in a Notion or Google Doc linked in the client's handoff package</li></ol>
+<p>The documentation step is the one most agencies skip. It is also the one that determines whether the site can be maintained by anyone other than the original designer six months later.</p>
+<h2>Common Webflow Issues for Agencies and How to Handle Them</h2>
+<p><strong>The class bloat problem.</strong> When multiple designers work on a site, or when a site is built quickly without naming discipline, Webflow projects accumulate hundreds of redundant classes. The Webflow Style Panel becomes unusable. Prevention is the only real fix: enforce naming conventions from day one and do a class audit before handoff.</p>
+<p><strong>Client-side edit errors.</strong> Clients using the Editor sometimes break layouts by pasting rich text with inline styles into plain text fields, or by uploading images without following the specified dimensions. Prevention: build detailed content guidelines into the handoff package. Mitigation: use custom fields with character limits and image crop constraints wherever possible.</p>
+<p><strong>CMS reference limits.</strong> Webflow CMS collections have field limits and reference limits that become constraints on complex sites. A site that needs to reference three or more CMS collections from a single collection item (e.g., a portfolio case study that references services, industries, and team members) can hit Webflow's relational limits quickly. Plan the data model before building the CMS, not after.</p>
+<p><strong>Hosting cost scaling.</strong> As an agency roster grows, Webflow hosting costs accumulate. A studio managing 20 client sites across different plan tiers is paying a meaningful monthly sum. Build this into your retainer pricing from the start rather than absorbing it as an overhead line item.</p>
+<p><strong>Interactions on mobile.</strong> Webflow's interactions system is powerful but requires specific attention to mobile behavior. Interactions built on the desktop breakpoint do not automatically work correctly on mobile. Test every interaction on a real device, not just the Webflow Designer's mobile preview mode.</p>
+<h2>Frequently Asked Questions</h2>
+<h3>How do agencies manage Webflow projects for multiple clients?</h3>
+<p>Agencies manage multiple Webflow projects by using Webflow Workspaces to separate client sites, applying consistent naming conventions across pages, classes, and assets, building reusable component libraries that speed up new project setup, and using Webflow's staging-to-live workflow for clean client review cycles.</p>
+<h3>Is Webflow good for agency client work?</h3>
+<p>Yes, particularly for design-led marketing sites where visual fidelity and animation quality matter. Webflow is the strongest platform for custom, branded web builds that need to be handed off to a client for ongoing CMS updates. It creates friction for complex e-commerce, heavy backend functionality, and clients with very low technical confidence or tight budgets.</p>
+<h3>How do I hand off a Webflow project to a client?</h3>
+<p>A clean Webflow client handoff typically includes: transferring the site to a workspace the client owns (or can access), setting up Webflow Editor access with appropriate content fields made editable, publishing the site to the client's custom domain, providing a written content update guide, and running a 30-minute walkthrough session. Document the class naming system and site structure so future maintenance is possible without you.</p>
+<h3>Can multiple designers work on the same Webflow project?</h3>
+<p>Yes. Webflow supports multiple collaborators on a project through Workspace seats. The main challenge is class naming collision and design inconsistency when multiple people are building simultaneously. A shared design system document and clear component ownership prevent most conflicts.</p>
+<h3>How do you build a design system in Webflow for a client?</h3>
+<p>Define style variables for the client's color tokens and type scale first. Build global components (navigation, footer, button variants, section wrappers) before building any pages. Use Components (formerly Symbols) for any element that appears on more than one page. Document the naming system and variable definitions in a handoff document. Run a class audit before final delivery.</p>
+<h3>What are the biggest Webflow issues agencies face?</h3>
+<p>The most common issues are class bloat from inconsistent naming, client editing errors in the Webflow Editor, CMS relational field limits on complex data models, hosting cost accumulation across a large client roster, and interactions that work on desktop but break on mobile without specific testing.</p>
+<h3>Is Webflow better than Wix for agency work?</h3>
+<p>Webflow is better for design-led, custom-built sites where visual quality and design system consistency matter. Wix is faster for low-cost, high-volume builds where the client needs to manage their own site with minimal training. The choice depends on your agency's positioning and the client profile you are serving.</p>
+<h2>Relevant Work</h2>
+<p>Sites I have designed and currently manage for clients in Webflow:</p>
+<ul><li><strong><a href="https://willomarty.net.ng/work/zaytrix">Zaytrix</a></strong> — Technology management company, Canada</li><li><strong><a href="https://willomarty.net.ng/work/caretakepros">CaretakePros</a></strong> — Property management, Nigeria</li><li><strong><a href="https://willomarty.net.ng/work/bioshield">Bioshield Solutions</a></strong> — Waste management, British Columbia</li></ul>
+<p>For the broader portfolio of brand identity and web design work, the <a href="https://willomarty.net.ng/work">work page</a> covers the full client list.</p>
+<p>If you are looking for a designer to build or take over an ongoing Webflow client roster, <a href="https://willomarty.net.ng/contact">get in touch</a>.</p>`,
+    tags: ["Webflow", "Client Management", "Agency Workflow", "Web Design"],
+    status: "published",
+    published_at: "2026-11-28T12:00:00.000Z",
+    created_at: "2026-11-28T12:00:00.000Z",
+    updated_at: "2026-11-28T12:00:00.000Z",
+  },
+  {
     id: "4fa0e1bc-908f-4ce6-8736-6fe1d94b667e",
     title: "Evaluating Webflow on Workflow and Client Management: What the Platform Gets Right and Where It Fights You",
     slug: "evaluating-webflow-workflow-client-management",
