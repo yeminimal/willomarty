@@ -182,6 +182,16 @@
   </url>
 
   <url>
+    <loc>https://willomarty.net.ng/articles/webflow-client-website-management</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://willomarty.net.ng/images/webflow-agency-management-og.webp</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://willomarty.net.ng/articles/evaluating-webflow-workflow-client-management</loc>
     <lastmod>2026-11-24</lastmod>
     <changefreq>monthly</changefreq>
