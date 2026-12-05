@@ -96,9 +96,9 @@ export const ARTICLES: Article[] = [
 <p>If you are looking for a designer to build or take over an ongoing Webflow client roster, <a href="https://willomarty.net.ng/contact">get in touch</a>.</p>`,
     tags: ["Webflow", "Client Management", "Agency Workflow", "Web Design"],
     status: "published",
-    published_at: "2026-11-28T12:00:00.000Z",
+    published_at: "2026-12-04T12:00:00.000Z",
     created_at: "2026-11-28T12:00:00.000Z",
-    updated_at: "2026-11-28T12:00:00.000Z",
+    updated_at: "2026-12-04T12:00:00.000Z",
   },
   {
     id: "4fa0e1bc-908f-4ce6-8736-6fe1d94b667e",

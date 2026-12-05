@@ -176,9 +176,19 @@
 
   <url>
     <loc>https://willomarty.net.ng/articles</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://willomarty.net.ng/articles/webflow-client-website-management</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://willomarty.net.ng/images/webflow-agency-management-og.webp</image:loc>
+    </image:image>
   </url>
 
   <url>
