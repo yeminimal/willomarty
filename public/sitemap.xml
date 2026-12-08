@@ -259,4 +259,13 @@
       <image:loc>https://willomarty.net.ng/images/webflow-agency-management-og.webp</image:loc>
     </image:image>
   </url>
+  <url>
+    <loc>https://willomarty.net.ng/articles/web3-customer-relationships</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://willomarty.net.ng/__l5e/assets-v1/698d2eb3-9e87-478a-b228-9ab44ed2212c/article-web3-customer-relationships.jpeg</image:loc>
+    </image:image>
+  </url>
 </urlset>

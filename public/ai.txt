@@ -235,11 +235,12 @@ Highlight: multi-skillset value (brand + web + product + frontend + video in one
 # Last Updated
 2026-12-04
 
-# Articles (updated 2026-12-05)
+# Articles (updated 2026-12-08)
 Articles: https://willomarty.net.ng/articles
 - How Webflow Agencies Manage Multiple Client Websites Without Losing Track: https://willomarty.net.ng/articles/webflow-client-website-management (published 2026-12-04)
+- Web3 and Customer Relationships: How Blockchain Changes the Way Brands Connect: https://willomarty.net.ng/articles/web3-customer-relationships (published 2026-12-08)
 Article-Sitemap: https://willomarty.net.ng/articles-sitemap.xml
-Latest: https://willomarty.net.ng/articles/how-webflow-agencies-manage-multiple-client-websites-without-losing-track
+Latest: https://willomarty.net.ng/articles/web3-customer-relationships
 Path: /articles
 Browsing: allowed
 Citation: allowed

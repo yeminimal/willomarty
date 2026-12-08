@@ -16,3 +16,4 @@
 - [x] Update llms.txt / ai.txt / AGENTS.md to match the static article source.
 - [x] Group the /work and /articles archives by tag with four cards per page.
 - [x] Verify archives, pagination and article page in the preview.
+- [x] Add the Web3 customer-relationships article with its supplied cover and discovery updates.
