@@ -175,6 +175,25 @@
   </url>
 
   <url>
+    <loc>https://willomarty.net.ng/brand-identity-design</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://willomarty.net.ng/website-design</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://willomarty.net.ng/product-design</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
     <loc>https://willomarty.net.ng/articles</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
@@ -267,5 +286,11 @@
     <image:image>
       <image:loc>https://willomarty.net.ng/__l5e/assets-v1/698d2eb3-9e87-478a-b228-9ab44ed2212c/article-web3-customer-relationships.jpeg</image:loc>
     </image:image>
+  </url>
+  <url>
+    <loc>https://willomarty.net.ng/articles/agencies-consistent-brand-voice-webflow-projects</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
 </urlset>

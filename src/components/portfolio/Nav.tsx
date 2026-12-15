@@ -3,6 +3,7 @@ import { Menu, X, Sun, Moon, Download } from "lucide-react";
 import { Link } from "@tanstack/react-router";
 import { Button } from "@/components/ui/button";
 import { useTheme } from "@/hooks/use-theme";
+import { SERVICE_NAV_LINKS } from "@/data/services";
 
 const PAGE_LINKS = [
   { to: "/about", label: "About" },
@@ -44,6 +45,15 @@ export function Nav() {
         </a>
         <nav className="hidden lg:flex items-center gap-3">
           {PAGE_LINKS.map((link) => <Link key={link.to} to={link.to} className="font-mono text-[11px] uppercase text-muted hover:text-accent">{link.label}</Link>)}
+          {SERVICE_NAV_LINKS.map((link) => (
+            <a
+              key={link.href}
+              href={link.href}
+              className="font-mono text-[11px] uppercase text-muted hover:text-accent"
+            >
+              {link.label}
+            </a>
+          ))}
           {LINKS.map((l) => (
             <a
               key={l.href}
@@ -93,6 +103,16 @@ export function Nav() {
         <div className="lg:hidden border-t border-border bg-background/95 backdrop-blur-md">
           <nav className="mx-auto max-w-[1100px] px-6 py-6 flex flex-col gap-4">
             {PAGE_LINKS.map((link) => <Link key={link.to} to={link.to} onClick={() => setOpen(false)} className="font-mono text-xs uppercase text-muted hover:text-accent">{link.label}</Link>)}
+            {SERVICE_NAV_LINKS.map((link) => (
+              <a
+                key={link.href}
+                href={link.href}
+                onClick={() => setOpen(false)}
+                className="font-mono text-xs uppercase text-muted hover:text-accent"
+              >
+                {link.label}
+              </a>
+            ))}
             {LINKS.map((l) => (
               <a
                 key={l.href}
