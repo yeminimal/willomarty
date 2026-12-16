@@ -13,9 +13,12 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as AboutRouteImport } from './routes/about'
 import { Route as AnalyticsRouteImport } from './routes/analytics'
 import { Route as ArticlesSitemapDotxmlRouteImport } from './routes/articles-sitemap[.]xml'
+import { Route as BrandIdentityDesignRouteImport } from './routes/brand-identity-design'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as EducationRouteImport } from './routes/education'
+import { Route as ProductDesignRouteImport } from './routes/product-design'
 import { Route as ProjectsRouteImport } from './routes/projects'
+import { Route as WebsiteDesignRouteImport } from './routes/website-design'
 import { Route as ArticlesIndexRouteImport } from './routes/articles.index'
 import { Route as ArticlesSlugRouteImport } from './routes/articles.$slug'
 import { Route as WorkIndexRouteImport } from './routes/work.index'
@@ -41,6 +44,11 @@ const ArticlesSitemapDotxmlRoute = ArticlesSitemapDotxmlRouteImport.update({
   path: '/articles-sitemap.xml',
   getParentRoute: () => rootRouteImport,
 } as any)
+const BrandIdentityDesignRoute = BrandIdentityDesignRouteImport.update({
+  id: '/brand-identity-design',
+  path: '/brand-identity-design',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ContactRoute = ContactRouteImport.update({
   id: '/contact',
   path: '/contact',
@@ -51,9 +59,19 @@ const EducationRoute = EducationRouteImport.update({
   path: '/education',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ProductDesignRoute = ProductDesignRouteImport.update({
+  id: '/product-design',
+  path: '/product-design',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ProjectsRoute = ProjectsRouteImport.update({
   id: '/projects',
   path: '/projects',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const WebsiteDesignRoute = WebsiteDesignRouteImport.update({
+  id: '/website-design',
+  path: '/website-design',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ArticlesIndexRoute = ArticlesIndexRouteImport.update({
@@ -82,9 +100,12 @@ export interface FileRoutesByFullPath {
   '/about': typeof AboutRoute
   '/analytics': typeof AnalyticsRoute
   '/articles-sitemap.xml': typeof ArticlesSitemapDotxmlRoute
+  '/brand-identity-design': typeof BrandIdentityDesignRoute
   '/contact': typeof ContactRoute
   '/education': typeof EducationRoute
+  '/product-design': typeof ProductDesignRoute
   '/projects': typeof ProjectsRoute
+  '/website-design': typeof WebsiteDesignRoute
   '/articles/$slug': typeof ArticlesSlugRoute
   '/work/$slug': typeof WorkSlugRoute
   '/articles/': typeof ArticlesIndexRoute
@@ -95,9 +116,12 @@ export interface FileRoutesByTo {
   '/about': typeof AboutRoute
   '/analytics': typeof AnalyticsRoute
   '/articles-sitemap.xml': typeof ArticlesSitemapDotxmlRoute
+  '/brand-identity-design': typeof BrandIdentityDesignRoute
   '/contact': typeof ContactRoute
   '/education': typeof EducationRoute
+  '/product-design': typeof ProductDesignRoute
   '/projects': typeof ProjectsRoute
+  '/website-design': typeof WebsiteDesignRoute
   '/articles/$slug': typeof ArticlesSlugRoute
   '/work/$slug': typeof WorkSlugRoute
   '/articles': typeof ArticlesIndexRoute
@@ -109,9 +133,12 @@ export interface FileRoutesById {
   '/about': typeof AboutRoute
   '/analytics': typeof AnalyticsRoute
   '/articles-sitemap.xml': typeof ArticlesSitemapDotxmlRoute
+  '/brand-identity-design': typeof BrandIdentityDesignRoute
   '/contact': typeof ContactRoute
   '/education': typeof EducationRoute
+  '/product-design': typeof ProductDesignRoute
   '/projects': typeof ProjectsRoute
+  '/website-design': typeof WebsiteDesignRoute
   '/articles/$slug': typeof ArticlesSlugRoute
   '/work/$slug': typeof WorkSlugRoute
   '/articles/': typeof ArticlesIndexRoute
@@ -124,9 +151,12 @@ export interface FileRouteTypes {
     | '/about'
     | '/analytics'
     | '/articles-sitemap.xml'
+    | '/brand-identity-design'
     | '/contact'
     | '/education'
+    | '/product-design'
     | '/projects'
+    | '/website-design'
     | '/articles/$slug'
     | '/work/$slug'
     | '/articles/'
@@ -137,9 +167,12 @@ export interface FileRouteTypes {
     | '/about'
     | '/analytics'
     | '/articles-sitemap.xml'
+    | '/brand-identity-design'
     | '/contact'
     | '/education'
+    | '/product-design'
     | '/projects'
+    | '/website-design'
     | '/articles/$slug'
     | '/work/$slug'
     | '/articles'
@@ -150,9 +183,12 @@ export interface FileRouteTypes {
     | '/about'
     | '/analytics'
     | '/articles-sitemap.xml'
+    | '/brand-identity-design'
     | '/contact'
     | '/education'
+    | '/product-design'
     | '/projects'
+    | '/website-design'
     | '/articles/$slug'
     | '/work/$slug'
     | '/articles/'
@@ -164,9 +200,12 @@ export interface RootRouteChildren {
   AboutRoute: typeof AboutRoute
   AnalyticsRoute: typeof AnalyticsRoute
   ArticlesSitemapDotxmlRoute: typeof ArticlesSitemapDotxmlRoute
+  BrandIdentityDesignRoute: typeof BrandIdentityDesignRoute
   ContactRoute: typeof ContactRoute
   EducationRoute: typeof EducationRoute
+  ProductDesignRoute: typeof ProductDesignRoute
   ProjectsRoute: typeof ProjectsRoute
+  WebsiteDesignRoute: typeof WebsiteDesignRoute
   ArticlesSlugRoute: typeof ArticlesSlugRoute
   WorkSlugRoute: typeof WorkSlugRoute
   ArticlesIndexRoute: typeof ArticlesIndexRoute
@@ -203,6 +242,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ArticlesSitemapDotxmlRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/brand-identity-design': {
+      id: '/brand-identity-design'
+      path: '/brand-identity-design'
+      fullPath: '/brand-identity-design'
+      preLoaderRoute: typeof BrandIdentityDesignRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/contact': {
       id: '/contact'
       path: '/contact'
@@ -217,11 +263,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof EducationRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/product-design': {
+      id: '/product-design'
+      path: '/product-design'
+      fullPath: '/product-design'
+      preLoaderRoute: typeof ProductDesignRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/projects': {
       id: '/projects'
       path: '/projects'
       fullPath: '/projects'
       preLoaderRoute: typeof ProjectsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/website-design': {
+      id: '/website-design'
+      path: '/website-design'
+      fullPath: '/website-design'
+      preLoaderRoute: typeof WebsiteDesignRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/articles/': {
@@ -260,9 +320,12 @@ const rootRouteChildren: RootRouteChildren = {
   AboutRoute: AboutRoute,
   AnalyticsRoute: AnalyticsRoute,
   ArticlesSitemapDotxmlRoute: ArticlesSitemapDotxmlRoute,
+  BrandIdentityDesignRoute: BrandIdentityDesignRoute,
   ContactRoute: ContactRoute,
   EducationRoute: EducationRoute,
+  ProductDesignRoute: ProductDesignRoute,
   ProjectsRoute: ProjectsRoute,
+  WebsiteDesignRoute: WebsiteDesignRoute,
   ArticlesSlugRoute: ArticlesSlugRoute,
   WorkSlugRoute: WorkSlugRoute,
   ArticlesIndexRoute: ArticlesIndexRoute,
