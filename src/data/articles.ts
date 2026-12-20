@@ -13,6 +13,51 @@ import type { Article } from "@/lib/articles.shared";
  */
 export const ARTICLES: Article[] = [
   {
+    id: "a8454672-e49f-4283-8cde-d1bbf4e8093a",
+    title: "How Webflow Handles Client Handoff: Building Sites Clients Can Actually Maintain",
+    seo_title: "Webflow Client Handoff: Build Sites Clients Can Maintain",
+    slug: "webflow-client-handoff-ongoing-content",
+    meta_description:
+      "A practical Webflow client handoff guide: structure the CMS for ongoing content, train clients in the Editor, transfer ownership and set clear support boundaries.",
+    cover_image_url: "/images/webflow-client-handoff.webp",
+    cover_image_alt:
+      "A designer and client reviewing a website content editor and handoff checklist together.",
+    cover_image_width: 1200,
+    cover_image_height: 630,
+    body_html: `<p>The moment a Webflow project actually gets tested is not launch day. It's three months later, when the client needs to update a price, add a new blog post, or swap out a photo, and finds out whether the site was built for them to maintain or built for the designer to keep being needed.</p>
+<p>Handoff is the part of a Webflow project most designers rush, and it's exactly the part that determines whether a client relationship ends cleanly or turns into a string of small, annoying support requests for the next two years.</p>
+<h2>What handoff actually means</h2>
+<p>Webflow client handoff is the process of delivering a finished Webflow website project to the client. It includes transferring site ownership, sharing credentials, and providing documentation or training. That's the mechanical definition. The practical one is simpler: handoff is finished when the client can do the common tasks without calling you.</p>
+<p>A clean website handoff transfer passes domain, hosting, and design components to the client and leaves nothing in the designer's name. Handing over a finished website means the client fully takes on responsibility for ongoing maintenance and future updates, which only works if they were actually set up to do it.</p>
+<h2>The Editor is the whole answer to “ongoing content needs”</h2>
+<p>The query that sits right next to client handoff in almost every search pattern is some version of “how do you build a site for a client who needs to update it constantly.” The answer is the same feature every time: the Webflow Editor.</p>
+<p>During the walkthrough, the client should always be shown the Webflow Editor, not the Designer. The Editor is the client-facing interface where they can update content without touching the design. This sets a clear boundary between content updates, which are the client's responsibility, and design changes, which stay the designer's responsibility and usually remain billable.</p>
+<p>Enabling client access to the Editor means they can edit content safely without risking structural changes to the site. For a business that publishes regularly, posts new case studies, updates pricing, or adds team members, this single feature is the difference between a site that stays current and one that goes stale within a month because every tiny edit requires an email to the developer.</p>
+<p>The CMS structure has to be built with this in mind from the start, not retrofitted after launch. If a client is going to add blog posts weekly, the Collection needs fields that make sense to a non-designer: a clear title field, a featured image slot, a rich text body, tags, nothing buried in a settings panel they were never shown.</p>
+<h2>What a real handoff checklist covers</h2>
+<p>Every handoff should run through the same sequence, regardless of project size.</p>
+<p>Final testing comes first. Before transferring anything, the project needs a genuine pre-launch review, every page, every form, every breakpoint, checked against a checklist rather than a quick scroll-through.</p>
+<p>Handoff documents and resources come next. This means templatizing and documenting everything the client will need to touch themselves. A short Loom or recorded walkthrough showing exactly how to update the pages they'll actually use goes further than a written manual nobody reads.</p>
+<p>Transferring ownership cleanly follows. Domain, hosting, CMS access, and any third-party integrations get moved into the client's own accounts, not left sitting under the designer's workspace indefinitely.</p>
+<p>Training is where most handoffs fall short. Training clients is critical to ensure they can manage their Webflow site confidently after handoff, since good training reduces their dependency on the designer for minor updates. A live walkthrough, even a short one, where the client actually clicks through updating a page themselves while the designer watches, catches confusion before it becomes a support ticket.</p>
+<p>A short grace period of ongoing support closes the loop. Offering a limited support window post-training, a week or two where quick questions get answered fast, builds trust without creating an indefinite obligation.</p>
+<h2>Handoff is not the end of the relationship, it's a pivot point</h2>
+<p>Here's the part agencies often miss: a good handoff is also the best moment to pitch ongoing work, not because the client needs hand-holding, but because the handoff itself makes the value of the build visible and measurable.</p>
+<p>The pitch is straightforward. The site has been built to be self-manageable for content updates, and a maintenance retainer exists for anything beyond that scope, whether that's custom functionality, CMS structure changes, or periodic design refreshes. This isn't upselling for its own sake. Some clients genuinely can manage their site independently after a good handoff. Others benefit from ongoing guidance, and offering that as a structured option, rather than leaving it as an awkward ad-hoc arrangement, respects both outcomes.</p>
+<p>Webflow's more recent features have made this phase smoother too. Page branching allows changes to be made to a client's live site without affecting what visitors see until the designer is ready to merge, which means post-handoff requests can be tested safely without touching the live experience the client is relying on day to day.</p>
+<h2>The actual test of whether handoff worked</h2>
+<p>Forget whether the documentation looks polished. The test is simple: can the client do the tasks they actually need to do, without calling the designer?</p>
+<p>If a client adds a blog post and it breaks the layout, the Collection wasn't structured properly. If they can't find where to update the homepage hero image without opening a support ticket, the Editor walkthrough wasn't thorough enough. If three months after launch they're still emailing for every small change, the handoff didn't actually hand anything off.</p>
+<p>A properly built Webflow site, with the CMS structured for the content the client will actually manage and a handoff process that includes real training, not just a document dump, is the difference between a site that becomes a long-term asset and one that quietly becomes another recurring support obligation nobody budgeted for.</p>
+<hr><h2>Sources</h2>
+<ul><li><a href="https://webflow.com/blog/hand-off-a-website">Site Handoff Transfer: How to Hand Off a Website in 6 Steps</a> — Webflow Blog</li><li><a href="https://webflow.com/blog/how-to-manage-clients-in-webflow-a-guide-to-seamless-agency-client-collaboration">How to Manage Clients in Webflow</a> — Webflow Blog</li><li><a href="https://www.devmatrix.us.com/webflow/features/webflow-client-handoff">Webflow Client Handoff</a> — DevMatrix</li><li><a href="https://university.webflow.com/resources/checklists/build-and-launch-checklist">Build &amp; Launch Checklist</a> — Webflow University</li><li><a href="https://www.flowninja.com/blog/questions-to-ask-a-webflow-agency">Hiring a Webflow Agency: 9 Questions to Ask Before You Commit</a> — FlowNinja</li><li><a href="https://getflywheel.com/layout/how-to-successfully-hand-off-websites-to-your-clients/">How to Successfully Hand Off Websites to Your Clients</a> — Flywheel</li><li><a href="https://blog.duda.co/how-to-hand-off-a-website-to-a-client">How to Hand Off a Website to a Client: The Devil Is in the Details</a> — Duda</li><li><a href="https://www.webstacks.com/blog/webflow-development-services-strategic-partner-guide">Webflow Development Services Strategic Partner Guide</a> — Webstacks</li></ul>`,
+    tags: ["Webflow", "Client Handoff", "CMS", "Agencies"],
+    status: "published",
+    published_at: "2026-12-20T12:00:00.000Z",
+    created_at: "2026-12-20T12:00:00.000Z",
+    updated_at: "2026-12-20T12:00:00.000Z",
+  },
+  {
     id: "b84a82b1-3e35-4b6f-9046-459c3e3c59f3",
     title:
       "How Agencies Maintain Consistent Brand Voice Across Multiple Webflow Client Projects at Scale",
