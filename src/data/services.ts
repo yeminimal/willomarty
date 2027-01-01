@@ -1,6 +1,11 @@
 export type ServiceCaseStudy = {
   name: string;
-  description: string;
+  summary: string;
+  image: string;
+  imageAlt: string;
+  /** Slug of a matching case study under /work/$slug. */
+  caseStudySlug?: string;
+  /** External project URL, used when the card links to a live site. */
   href?: string;
   external?: boolean;
 };
@@ -10,7 +15,7 @@ export type ServicePageContent = {
   label: string;
   title: string;
   description: string;
-  introduction: string[];
+  intro: string;
   offerings: { title: string; description: string }[];
   caseStudies: ServiceCaseStudy[];
   process: string[];
@@ -24,10 +29,8 @@ export const SERVICE_PAGES: ServicePageContent[] = [
     title: "Brand Identity Design in Lagos, Nigeria (and Everywhere Else)",
     description:
       "Brand identity design for companies that need a complete, scalable visual system—not just a logo. Based in Lagos, Nigeria and working everywhere.",
-    introduction: [
-      "I design brand identities for companies that need to be taken seriously the moment someone sees them, not after a long explanation of what the business does. Logo systems, color and typography, pattern and texture, voice and tone, and the discipline to make sure all of it holds up whether it's on a website, a hard hat, a social post, or a business card.",
-      "This is for founders and companies who need a brand that works as hard as the business behind it. Not a logo delivered in a zip file with no system behind it. A brand built to scale.",
-    ],
+    intro:
+      "Brand identities for companies that need to be taken seriously the moment someone sees them.",
     offerings: [
       {
         title: "Logo and visual identity systems",
@@ -53,15 +56,17 @@ export const SERVICE_PAGES: ServicePageContent[] = [
     caseStudies: [
       {
         name: "Moon Republic Academy",
-        description:
-          "Brand and marketing design for a Web3 education platform, where the brief was to move away from the generic crypto visual language (neon gradients, stock coin imagery) that every other project in the space was using, and build something distinctly its own. Social and marketing design, built with intention rather than category defaults.",
-        href: "/work/moon-republic",
+        summary: "A Web3 education brand built to escape the neon-gradient crypto look.",
+        image: "/images/work-moon-republic-brand.webp",
+        imageAlt: "Moon Republic crescent mark and wordmark on a cobalt blue crescent pattern",
+        caseStudySlug: "moon-republic",
       },
       {
         name: "Zamack Consults",
-        description:
-          "A visual identity and marketing system built to scale across recurring campaigns, not just a one-off logo. The logo moved from two solid colors to a monochrome mark for legibility and scalability, while the purple gradient that defined the original concept moved into the marketing system instead of disappearing.",
-        href: "/work/zamack-consults",
+        summary: "A legal services identity built on clarity, authority and trust.",
+        image: "/images/work-zamack.webp",
+        imageAlt: "Zamack Consults purple glass starburst emblem on a pale background",
+        caseStudySlug: "zamack-consults",
       },
     ],
     process: [
@@ -73,18 +78,16 @@ export const SERVICE_PAGES: ServicePageContent[] = [
   {
     slug: "website-design",
     label: "Website",
-    title: "Website Design and Development for Businesses That Need to Be Found, Trusted, and Used",
+    title: "Website Design and Development with Framer, Webflow, and WordPress",
     description:
-      "Website design and development in Webflow, Framer, and custom React/TypeScript—built to look right, load fast, rank, and stay easy to manage.",
-    introduction: [
-      "A website is not a URL. It's the first impression most people will ever have of your business, and the infrastructure behind it, technical SEO, performance, accessibility, content management, determines whether that first impression ever happens at all. I design and build websites in Webflow, Framer, and custom React/TypeScript, depending on what the project actually needs rather than what's easiest to sell.",
-      "This is for businesses and founders who need a site that looks right, loads fast, ranks, and doesn't fall apart the moment someone tries to update it themselves.",
-    ],
+      "Website design and development with Framer, Webflow, and WordPress—built to look right, load fast, rank, and stay easy to manage.",
+    intro:
+      "A website is the first impression most people will ever have of your business — the technical foundation behind it decides whether that impression happens at all.",
     offerings: [
       {
         title: "Design and build",
         description:
-          "Full website design and development, built in Webflow or Framer for most projects, or custom-coded in React/TypeScript when the project's complexity calls for it.",
+          "Full website design and development, built in Framer, Webflow, or WordPress for most projects, or custom-coded when the project's complexity calls for it.",
       },
       {
         title: "Technical SEO",
@@ -104,23 +107,35 @@ export const SERVICE_PAGES: ServicePageContent[] = [
     ],
     caseStudies: [
       {
-        name: "Incash",
-        description:
-          "Marketing website and employer-facing pages for a fintech earned-wage-access platform, built alongside the mobile and web app product design. Delivered across three surfaces at once: web app, mobile app, and marketing website. The product now sits at 50K+ downloads and a 4.0 rating on Google Play.",
-        href: "/work/incash",
-      },
-      {
         name: "Tutchonce",
-        description:
-          "Website design and development for a professional cleaning and facility maintenance company serving Lagos, Nigeria (residential, office, post-construction and facility maintenance services). Built around a clear four-step enquiry-to-booking flow and localized service-area pages across Lekki, Victoria Island, Ikoyi, Ikeja, Ajah and Ikorodu. Live at tutchonce.com.ng.",
+        summary: "A four-step enquiry-to-booking website for a Lagos cleaning company.",
+        image: "/images/work-tutchonce.webp",
+        imageAlt: "Tutchonce cleaning services website on a laptop and phone by a bright window",
         href: "https://www.tutchonce.com.ng/",
         external: true,
       },
       {
+        name: "Frauwa",
+        summary: "One website carrying roofing, interiors and façades for a national contractor.",
+        image: "/images/work-frauwa-web.webp",
+        imageAlt:
+          "Frauwa Roofs and Interior Decor website on a laptop beside roofing and marble samples",
+        href: "https://www.frauwa.com.ng/",
+        external: true,
+      },
+      {
+        name: "Incash",
+        summary: "A fintech marketing site shipped alongside its web and mobile apps.",
+        image: "/images/work-incash.webp",
+        imageAlt: "Incash mobile app on a phone held in two hands against a blue background",
+        caseStudySlug: "incash",
+      },
+      {
         name: "YDPay",
-        description:
-          "Webflow redesign and optimization for a fintech crypto platform (client details under NDA; live site at ydpay.webflow.io). Focused on rebalancing the homepage hero, improving legibility and accessibility across support and FAQ content, and building out new feature pages within an existing visual system.",
-        href: "/work/webflow-development",
+        summary: "A Webflow redesign that sharpened legibility, accessibility and navigation.",
+        image: "/images/work-ydpay.webp",
+        imageAlt: "YDPay payments website shown on a laptop and phone",
+        caseStudySlug: "webflow-development",
       },
     ],
     process: [
@@ -135,10 +150,7 @@ export const SERVICE_PAGES: ServicePageContent[] = [
     title: "UI/UX and Product Design for Apps and Platforms People Actually Use",
     description:
       "UI/UX and product design for web apps and mobile products, from onboarding flows to dashboards—with frontend engineering insight built in.",
-    introduction: [
-      "Good product design is invisible when it works and painfully obvious when it doesn't. I design UI/UX for web apps and mobile products, from onboarding flows to dashboards, with a frontend engineering background that means design decisions get made with an understanding of how they'll actually be built, not just how they look in a static file.",
-      "This is for founders and teams building a product that real users, not just the founding team, need to understand and trust on first use.",
-    ],
+    intro: "Good product design is invisible when it works, and painfully obvious when it doesn't.",
     offerings: [
       {
         title: "UI/UX design",
@@ -164,14 +176,17 @@ export const SERVICE_PAGES: ServicePageContent[] = [
     caseStudies: [
       {
         name: "Incash",
-        description:
-          "Full product design for a fintech earned-wage-access platform, spanning a mobile app, web app, and marketing website, with three distinct user types to design for. The onboarding and first-run experience was built around clarity for users encountering the concept of earned wage access for the first time. The product is live at 50K+ downloads with a 4.0 rating on Google Play.",
-        href: "/work/incash",
+        summary:
+          "A three-sided fintech product from onboarding to dashboard, live at 50K+ downloads.",
+        image: "/images/work-incash.webp",
+        imageAlt: "Incash mobile app on a phone held in two hands against a blue background",
+        caseStudySlug: "incash",
       },
       {
         name: "Tryseeqr (Seeqr)",
-        description:
-          "Product design and frontend build for a privacy-first, mobile-first QR code scanner web app, built to solve a real gap: low-end Android and iOS devices that lack native Google Lens support and can't scan QR codes otherwise. Client-side image decoding, no server uploads, no tracking. Design work included a full design system overhaul, accessibility fixes brought up to WCAG 2.1 AA compliance, and restoring the core upload flow to its simplest, lowest-friction form after early ‘improvements’ added unwanted steps.",
+        summary: "A privacy-first QR scanner designed for devices without native scanning.",
+        image: "/images/work-seeqr.webp",
+        imageAlt: "Seeqr QR scanner app on a phone with lime-green viewfinder brackets",
       },
     ],
     process: [
