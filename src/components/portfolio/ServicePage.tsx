@@ -5,6 +5,7 @@ import { Nav } from "@/components/portfolio/Nav";
 import { Footer } from "@/components/portfolio/Footer";
 import { Breadcrumbs } from "@/components/portfolio/Breadcrumbs";
 import { SectionLabel } from "@/components/portfolio/SectionLabel";
+import { ServiceWorkCard } from "@/components/portfolio/ServiceWorkCard";
 import { SITE_URL } from "@/lib/articles.shared";
 
 export function ServicePage({ service }: { service: ServicePageContent }) {
@@ -23,26 +24,34 @@ export function ServicePage({ service }: { service: ServicePageContent }) {
             currentPage={canonical}
           />
 
-          <section className="mt-12 border-b border-border pb-16 md:pb-24">
+          <section className="mt-10 border-b border-border pb-10 md:mt-12 md:pb-14">
             <SectionLabel>{service.label} · Lagos, Nigeria</SectionLabel>
-            <h1 className="display-serif mt-7 max-w-5xl text-balance text-4xl leading-[1.08] md:text-6xl">
+            <h1 className="display-serif mt-6 max-w-4xl text-balance text-4xl leading-[1.08] md:text-6xl">
               {service.title}
             </h1>
-            <div className="mt-8 flex max-w-3xl flex-col gap-5 text-base leading-relaxed text-foreground/75 md:text-lg">
-              {service.introduction.map((paragraph) => (
-                <p key={paragraph}>{paragraph}</p>
-              ))}
-            </div>
+            <p className="mt-6 max-w-2xl text-base leading-relaxed text-foreground/70">
+              {service.intro}
+            </p>
             <a
               href="/contact"
-              className="mt-9 inline-flex items-center gap-3 border border-accent-dim px-5 py-3 font-mono text-xs uppercase tracking-[0.16em] text-accent-dim transition-colors hover:bg-accent hover:text-background"
+              className="mt-8 inline-flex items-center gap-3 border border-accent-dim px-5 py-3 font-mono text-xs uppercase tracking-[0.16em] text-accent-dim transition-colors hover:bg-accent hover:text-background"
             >
               {service.cta}
               <ArrowUpRight aria-hidden="true" size={15} />
             </a>
           </section>
 
-          <section className="border-b border-border py-16 md:py-20">
+          <section className="border-b border-border py-12 md:py-16">
+            <SectionLabel>Selected work</SectionLabel>
+            <h2 className="display-serif mt-5 text-3xl md:text-4xl">Built for real-world use.</h2>
+            <div className="mt-8 grid gap-x-8 gap-y-12 md:grid-cols-2">
+              {service.caseStudies.map((study) => (
+                <ServiceWorkCard key={study.name} study={study} />
+              ))}
+            </div>
+          </section>
+
+          <section className="border-b border-border py-12 md:py-16">
             <SectionLabel>What&apos;s included</SectionLabel>
             <h2 className="display-serif mt-5 text-3xl md:text-4xl">
               A system built around the work.
@@ -54,42 +63,6 @@ export function ServicePage({ service }: { service: ServicePageContent }) {
                   <p className="mt-3 max-w-xl leading-relaxed text-muted">{offering.description}</p>
                 </article>
               ))}
-            </div>
-          </section>
-
-          <section className="border-b border-border py-16 md:py-20">
-            <SectionLabel>Selected work</SectionLabel>
-            <h2 className="display-serif mt-5 text-3xl md:text-4xl">Built for real-world use.</h2>
-            <div className="mt-10 grid gap-6 md:grid-cols-2">
-              {service.caseStudies.map((study) => {
-                const content = (
-                  <>
-                    <div className="flex items-start justify-between gap-4">
-                      <h3 className="display-serif text-2xl">{study.name}</h3>
-                      {study.href && (
-                        <ArrowUpRight aria-hidden="true" className="mt-1 shrink-0" size={18} />
-                      )}
-                    </div>
-                    <p className="mt-4 leading-relaxed text-muted">{study.description}</p>
-                  </>
-                );
-
-                return study.href ? (
-                  <a
-                    key={study.name}
-                    href={study.href}
-                    target={study.external ? "_blank" : undefined}
-                    rel={study.external ? "noopener noreferrer" : undefined}
-                    className="group border border-border bg-surface p-6 transition-colors hover:border-accent-dim focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent"
-                  >
-                    {content}
-                  </a>
-                ) : (
-                  <article key={study.name} className="border border-border bg-surface p-6">
-                    {content}
-                  </article>
-                );
-              })}
             </div>
           </section>
 
